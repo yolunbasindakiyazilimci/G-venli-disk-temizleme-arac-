@@ -1,0 +1,8 @@
+# Bu uygulama sadece Python standart kütüphanesini kullanır.
+# Ekstra paket kurulumu gerekmez.
+# Python 3.8+ yeterli.
+
+# Geliştirme için (opsiyonel):
+# pyinstaller  # .exe yapmak için
+PYEOF
+echo "done"
