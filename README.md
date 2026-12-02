@@ -3,7 +3,7 @@
 15 yaşında bir yazılımcı adayı olarak geliştirdiğim, **güvenli disk temizleme** aracı.
 Format atmadan gigabaytlarca yer açmak için.
 
-📺 **YouTube:** [Yolun Başındaki Yazılımcı](#) *(kanal linki eklenecek)*
+📺 **YouTube:** [Yolun Başındaki Yazılımcı](https://www.youtube.com/@yolunba%C5%9F%C4%B1ndakiyaz%C4%B1l%C4%B1mc%C4%B1)
 
 ## ✨ Özellikler
 
@@ -49,6 +49,6 @@ MIT License — özgürce kullan, değiştir, paylaş.
 
 **Yolun Başındaki Yazılımcı** — 15 yaşında, sıfırdan yazılım öğrenen biri.
 - GitHub: [@yolunbasindakiyazilimci](https://github.com/yolunbasindakiyazilimci)
-- YouTube: [Yolun Başındaki Yazılımcı](#)
+- YouTube: [Yolun Başındaki Yazılımcı](https://www.youtube.com/@yolunba%C5%9F%C4%B1ndakiyaz%C4%B1l%C4%B1mc%C4%B1)
 PYEOF
 echo "done"
